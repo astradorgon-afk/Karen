@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+    </style>
+    <boby>
+        <div class="card"> 
+            <img src="IMG_20220613_154444.jpg" alt="IMG_20220613_154444">
+             <h5>akoakoa</h5>
+             <button id="btn-aboutme">about ME</button>
+             <div id="info" class="hide">
+                <h5>memem</h5>
+             </div>
+        </div>  
+     <script src="script.js">    
+     </script>
+       
+     </boby>
+     <script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  const btnAboutme = document.getElementById('btn-aboutme');
+  const divAboutme = document.getElementById('info');
+
+  btnAboutme.addEventListener('click', function() {
+
+    if (divAboutme.classList.contains('hide')) {
+      divAboutme.classList.remove('hide');
+      btnAboutme.textContent = "Show Less";
+    } else {
+      divAboutme.classList.add('hide'); 
+      btnAboutme.textContent = "ABOUT ME";
+    }
+
+  });
+
+});</script>
+</head>
+<body>
+    
+</body>
+</html>

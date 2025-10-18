@@ -1,0 +1,32 @@
+ body {
+      transition: background-color 0.3s ease, color 0.3s ease;
+      background-color: white;
+      color: black;
+    }
+
+   
+    .dark_mode {
+      background-color: black;
+      color: rgb(249, 241, 231);
+    }
+
+    
+    .img_center {
+      display: block;
+      margin: 20px auto;
+      max-width: 300px;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    
+    .center {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+
+
+    .design:hover {
+      background-color: gray;
+    }
